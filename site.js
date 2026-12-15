@@ -1,4 +1,4 @@
-/* Yabu Games sitesi — iki sayfanın ortak betiği (hamburger + sayfa içi kaydırma).
+/* Nubbiq Games sitesi — iki sayfanın ortak betiği (hamburger + sayfa içi kaydırma).
    Bağımlılık yok; GitHub Pages doğrudan yayınlar. */
 (function () {
   'use strict';
@@ -20,7 +20,7 @@
   }
 
   // ── Sayfa içi bağlantılar: ADRESTE # BIRAKMA (22 Eylül, kullanıcı) ──────
-  // Menüdeki "Games"e basınca adres yabugames.github.io/#games oluyordu. Bağlantı
+  // Menüdeki "Games"e basınca adres sonuna #games ekleniyordu. Bağlantı
   // gerçek <a href="#..."> olarak KALIYOR (JavaScript kapalıysa da çalışsın), ama tıklamada
   // kaydırmayı biz yapıp adresi temizliyoruz. Odak da hedefe taşınır: klavyeyle gezen
   // kullanıcı kaydıktan sonra oradan devam eder.
