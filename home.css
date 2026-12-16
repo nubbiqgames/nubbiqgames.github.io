@@ -17,7 +17,7 @@
 }
 
 .brand { margin: 0; display: flex; flex-direction: column; align-items: center; gap: 4px; }
-.brand img { display: block; width: min(64vw, 520px); height: auto; }
+.brand img { display: block; width: min(78vw, 600px); height: auto; }
 .brand span {
   font-family: var(--display);
   font-weight: 800;
