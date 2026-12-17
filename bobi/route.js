@@ -4,7 +4,7 @@
   // 16 Ara 2026: Bobi yeni paketle yeniden yayinlaniyor (com.bobiblockpuzzle.game). Eski App Store kaydi satistan cekildi;
   // yeni iOS uygulamasinin sayisal kimligi gelince APPLE_ID'ye yazilir. Bos iken iPhone sayfayi gorur (App Store rozeti gizli).
   var PLAY = "https://play.google.com/store/apps/details?id=com.bobiblockpuzzle.game";
-  var APPLE_ID = "";
+  var APPLE_ID = "6848200386";  // 17 Ara 2026: yeni iOS uygulamasi yayinda (US dahil 175 ulke)
   var APPLE = APPLE_ID ? "https://apps.apple.com/app/id" + APPLE_ID : null;
   function source(search) {
     var m = /[?&]s=([^&#]*)/.exec(search || "");
